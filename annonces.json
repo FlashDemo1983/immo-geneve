@@ -1,4 +1,60 @@
 {
-  "derniere_maj": null,
-  "annonces": []
+  "derniere_maj": "2026-12-26T19:46:12+00:00",
+  "annonces": [
+    {
+      "id": "immobilier.ch_7681848278913816368",
+      "titre": "Appartements ou maisons à acheter dans la ville de Bernex",
+      "commune": "Bernex",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/bernex/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_8132687106052395639",
+      "titre": "Appartements ou maisons à acheter dans la ville de Vessy",
+      "commune": "Vessy",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/vessy/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_192988626846534670",
+      "titre": "Top Annonce recommandée par l'agence CHF 2'475'000.- Appartement 7 pièces 1208 Genève, Con",
+      "commune": "Genève",
+      "pieces": 7.0,
+      "surface": 158,
+      "prix": 2475000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/geneve/naef-immobilier-geneve-341/grand-appartement-familial-coeur-champel-1623203",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_6131777733635625056",
+      "titre": "Top Annonce recommandée par l'agence CHF 2'200'000.- Maison jumelée 5 pièces 1228 Plan-les",
+      "commune": "Plan-Les-Ouates",
+      "pieces": 5.0,
+      "surface": 122,
+      "prix": 2200000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/plan-les-ouates/naef-immobilier-geneve-341/belle-maison-mitoyenne-calme-plan-les-ouates-1606655",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_4930751036829423843",
+      "titre": "New CHF 1'950'000.- Maison 8 pièces 1232 Confignon, Contactez l'agence pour l'adresse 120",
+      "commune": "Confignon",
+      "pieces": 8.0,
+      "surface": 120,
+      "prix": 1950000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/confignon/cayden-immobilier-1671/exclusivite-villa-plain-pied-terrain-ensoleille-1634834",
+      "nouveauProgramme": false
+    }
+  ]
 }
