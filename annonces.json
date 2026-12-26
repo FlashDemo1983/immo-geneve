@@ -1,4 +1,16 @@
 {
-  "derniere_maj": "2026-12-26T18:55:00+01:00",
-  "annonces": []
+  "derniere_maj": "2026-12-26T19:25:00+01:00",
+  "annonces": [
+    {
+      "id": "test_1",
+      "titre": "Appartement 5.5 pièces neuf avec terrasse",
+      "commune": "Plan-les-Ouates",
+      "pieces": 5.5,
+      "surface": 135,
+      "prix": 1950000,
+      "source": "Test",
+      "url": "https://www.homegate.ch/fr",
+      "nouveauProgramme": true
+    }
+  ]
 }
