@@ -1,6 +1,127 @@
 {
-  "derniere_maj": "2026-12-26T19:46:12+00:00",
+  "derniere_maj": "2026-12-27T17:25:23+00:00",
   "annonces": [
+    {
+      "id": "immobilier.ch_4175529929242759393",
+      "titre": "Appartements ou maisons à acheter dans la ville de Vessy",
+      "commune": "Vessy",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/vessy/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_7438014212880775320",
+      "titre": "Appartements ou maisons à acheter dans la ville de Genève",
+      "commune": "Genève",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/geneve/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_823484140427136227",
+      "titre": "Appartements ou maisons à acheter dans la ville de Plan-les-Ouates",
+      "commune": "Plan-Les-Ouates",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/plan-les-ouates/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_2263865184118959360",
+      "titre": "Appartements ou maisons à acheter dans la ville de Petit-Lancy",
+      "commune": "Petit-Lancy",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/petit-lancy/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_913410014051256311",
+      "titre": "Appartements ou maisons à acheter dans la ville de Confignon",
+      "commune": "Confignon",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/confignon/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_3445367247988849676",
+      "titre": "Appartements ou maisons à acheter dans la ville de Conches",
+      "commune": "Conches",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/conches/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_3392765138833497086",
+      "titre": "Top CHF 1'790'000.- Appartement 6 pièces Bernex, Chemin de la Pesse 160 m 2 4 3 6",
+      "commune": "Bernex",
+      "pieces": 6.0,
+      "surface": 160,
+      "prix": 1790000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/bernex/solanya-properties-3130/6-pieces-cur-nouveau-quartier-jardin-1577050",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_4593756251894621506",
+      "titre": "Top CHF 2'450'000.- Maison 7 pièces 1233 Bernex, Contactez l'agence pour l'adresse 246 m 2",
+      "commune": "Bernex",
+      "pieces": 7.0,
+      "surface": 246,
+      "prix": 2450000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/bernex/cayden-immobilier-1671/belle-maison-superbement-renovee-1430552",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_3011526827595150639",
+      "titre": "Top Annonce recommandée par l'agence CHF 1'550'000.- Villa 8 pièces 1213 Onex, Contactez l",
+      "commune": "Onex",
+      "pieces": 8.0,
+      "surface": 180,
+      "prix": 1550000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/onex/naef-immobilier-geneve-341/charmante-villa-bord-aire-vente-usufruit-1532562",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_146396748463156083",
+      "titre": "Top CHF 2'000'000.- Appartement 6.5 pièces 1203 Genève, Contactez l'agence pour l'adresse",
+      "commune": "Genève",
+      "pieces": 6.5,
+      "surface": 150,
+      "prix": 2000000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/geneve/bastion-immobilier-2284/appartement-spacieux-65-pieces-rive-droite-1495268",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_2729157618743390480",
+      "titre": "New CHF 1'950'000.- Maison 8 pièces 1232 Confignon, Contactez l'agence pour l'adresse 120",
+      "commune": "Confignon",
+      "pieces": 8.0,
+      "surface": 120,
+      "prix": 1950000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/confignon/cayden-immobilier-1671/exclusivite-villa-plain-pied-terrain-ensoleille-1634834",
+      "nouveauProgramme": false
+    },
     {
       "id": "immobilier.ch_7681848278913816368",
       "titre": "Appartements ou maisons à acheter dans la ville de Bernex",
