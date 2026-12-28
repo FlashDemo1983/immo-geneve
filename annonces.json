@@ -1,6 +1,105 @@
 {
-  "derniere_maj": "2026-12-27T17:25:23+00:00",
+  "derniere_maj": "2026-12-28T17:39:50+00:00",
   "annonces": [
+    {
+      "id": "immobilier.ch_1494655122257341047",
+      "titre": "Appartements ou maisons à acheter dans la ville de Vessy",
+      "commune": "Vessy",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/vessy/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_7266919584590619280",
+      "titre": "Appartements ou maisons à acheter dans la ville de Grand-Lancy",
+      "commune": "Grand-Lancy",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/grand-lancy/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_6353035247747266811",
+      "titre": "Appartements ou maisons à acheter dans la ville de Onex",
+      "commune": "Onex",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/onex/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_3370460018586252736",
+      "titre": "Appartements ou maisons à acheter dans la ville de Petit-Lancy",
+      "commune": "Petit-Lancy",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/petit-lancy/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_226221527757124868",
+      "titre": "Appartements ou maisons à acheter dans la ville de Bernex",
+      "commune": "Bernex",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/bernex/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_7785022354508798482",
+      "titre": "Appartements ou maisons à acheter dans la ville de Conches",
+      "commune": "Conches",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/conches/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_3869411067508773228",
+      "titre": "Top CHF 2'450'000.- Maison 7 pièces 1233 Bernex, Contactez l'agence pour l'adresse 246 m 2",
+      "commune": "Bernex",
+      "pieces": 7.0,
+      "surface": 246,
+      "prix": 2450000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/bernex/cayden-immobilier-1671/belle-maison-superbement-renovee-1430552",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_2194568117444851062",
+      "titre": "Top CHF 1'860'000.- Appartement 6 pièces Bernex, Route de soral 111 189 m 2 4 6",
+      "commune": "Bernex",
+      "pieces": 6.0,
+      "surface": 1189,
+      "prix": 1860000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/bernex/kenzia-2930/lully-189-m-jardin-alternative-grand-appartement-travaux-janvier-1578789",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_8867354661919341988",
+      "titre": "New CHF 1'950'000.- Maison 8 pièces 1232 Confignon, Contactez l'agence pour l'adresse 120",
+      "commune": "Confignon",
+      "pieces": 8.0,
+      "surface": 120,
+      "prix": 1950000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/confignon/cayden-immobilier-1671/exclusivite-villa-plain-pied-terrain-ensoleille-1634834",
+      "nouveauProgramme": false
+    },
     {
       "id": "immobilier.ch_4175529929242759393",
       "titre": "Appartements ou maisons à acheter dans la ville de Vessy",
