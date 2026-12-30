@@ -1,6 +1,61 @@
 {
-  "derniere_maj": "2026-12-29T17:38:30+00:00",
+  "derniere_maj": "2026-12-30T17:37:29+00:00",
   "annonces": [
+    {
+      "id": "immobilier.ch_744995585283953615",
+      "titre": "Appartements ou maisons à acheter dans la ville de Bernex",
+      "commune": "Bernex",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/bernex/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_6226262806277023545",
+      "titre": "Appartements ou maisons à acheter dans la ville de Genève",
+      "commune": "Genève",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/geneve/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_328729707933969066",
+      "titre": "Top CHF 1'430'000.- Appartement 5 pièces Bernex, Chemin de la Pesse 140 m 2 3 2 5",
+      "commune": "Bernex",
+      "pieces": 5.0,
+      "surface": 140,
+      "prix": 1430000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/bernex/solanya-properties-3130/appartements-5-pieces-neuf-coeur-parc-paysager-1577051",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_6823660915718572056",
+      "titre": "Top Annonce recommandée par l'agence CHF 2'200'000.- Maison jumelée 5 pièces 1228 Plan-les",
+      "commune": "Plan-Les-Ouates",
+      "pieces": 5.0,
+      "surface": 122,
+      "prix": 2200000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/plan-les-ouates/naef-immobilier-geneve-341/belle-maison-mitoyenne-calme-plan-les-ouates-1606655",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_4546699609987654611",
+      "titre": "Top CHF 1'740'000.- Appartement 5 pièces Bernex, Route de soral 111 159 m 2 3 5",
+      "commune": "Bernex",
+      "pieces": 5.0,
+      "surface": 1159,
+      "prix": 1740000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/bernex/kenzia-2930/lully-159-m-jardin-alternative-grand-appartement-travaux-janvier-1578788",
+      "nouveauProgramme": false
+    },
     {
       "id": "immobilier.ch_6985853208230211727",
       "titre": "Appartements ou maisons à acheter dans la ville de Onex",
