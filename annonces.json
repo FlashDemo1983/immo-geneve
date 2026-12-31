@@ -1,6 +1,72 @@
 {
-  "derniere_maj": "2026-12-30T17:37:29+00:00",
+  "derniere_maj": "2026-12-31T17:38:43+00:00",
   "annonces": [
+    {
+      "id": "immobilier.ch_5730086315723970600",
+      "titre": "Appartements ou maisons à acheter dans la ville de Vessy",
+      "commune": "Vessy",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/vessy/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_1946611709549086423",
+      "titre": "Top CHF 1'520'000.- Appartement 5 pièces 1233 Bernex, Contactez l'agence pour l'adresse 11",
+      "commune": "Bernex",
+      "pieces": 5.0,
+      "surface": 110,
+      "prix": 1520000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/bernex/grange-immobilier-34/bel-appartement-traversant-5-pieces-1628120",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_2930296213737864360",
+      "titre": "Top Prix sur demande Villa 9 pièces 1231 Conches, Contactez l'agence pour l'adresse 5 9",
+      "commune": "Conches",
+      "pieces": 9.0,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/conches/mc-properties-2793/exclusivite-villa-riva-conches-1551812",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_8065302137026274320",
+      "titre": "Top CHF 1'740'000.- Appartement 5 pièces Bernex, Route de soral 111 159 m 2 3 5",
+      "commune": "Bernex",
+      "pieces": 5.0,
+      "surface": 1159,
+      "prix": 1740000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/bernex/kenzia-2930/lully-159-m-jardin-alternative-grand-appartement-travaux-janvier-1578788",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_9103454112977843805",
+      "titre": "Top CHF 2'450'000.- Maison 7 pièces 1233 Bernex, Contactez l'agence pour l'adresse 246 m 2",
+      "commune": "Bernex",
+      "pieces": 7.0,
+      "surface": 246,
+      "prix": 2450000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/bernex/cayden-immobilier-1671/belle-maison-superbement-renovee-1430552",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_9097752396061054758",
+      "titre": "Top CHF 2'000'000.- Appartement 6.5 pièces 1203 Genève, Contactez l'agence pour l'adresse",
+      "commune": "Genève",
+      "pieces": 6.5,
+      "surface": 150,
+      "prix": 2000000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/geneve/bastion-immobilier-2284/appartement-spacieux-65-pieces-rive-droite-1495268",
+      "nouveauProgramme": false
+    },
     {
       "id": "immobilier.ch_744995585283953615",
       "titre": "Appartements ou maisons à acheter dans la ville de Bernex",
