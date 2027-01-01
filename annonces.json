@@ -1,6 +1,83 @@
 {
-  "derniere_maj": "2026-12-31T17:38:43+00:00",
+  "derniere_maj": "2027-01-01T17:31:01+00:00",
   "annonces": [
+    {
+      "id": "immobilier.ch_6047052445229215019",
+      "titre": "Appartements ou maisons à acheter dans la ville de Bernex",
+      "commune": "Bernex",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/bernex/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_847759812922607856",
+      "titre": "Appartements ou maisons à acheter dans la ville de Conches",
+      "commune": "Conches",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/conches/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_6735440429295258723",
+      "titre": "Appartements ou maisons à acheter dans la ville de Genève",
+      "commune": "Genève",
+      "pieces": 5,
+      "surface": 110,
+      "prix": 0,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement-maison/geneve/geneve/page-1?clrs=1",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_3133192301689579881",
+      "titre": "Top CHF 1'520'000.- Appartement 5 pièces 1233 Bernex, Contactez l'agence pour l'adresse 11",
+      "commune": "Bernex",
+      "pieces": 5.0,
+      "surface": 110,
+      "prix": 1520000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/bernex/grange-immobilier-34/bel-appartement-traversant-5-pieces-1628120",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_6541074496977022941",
+      "titre": "Top CHF 2'450'000.- Maison 7 pièces 1233 Bernex, Contactez l'agence pour l'adresse 246 m 2",
+      "commune": "Bernex",
+      "pieces": 7.0,
+      "surface": 246,
+      "prix": 2450000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/bernex/cayden-immobilier-1671/belle-maison-superbement-renovee-1430552",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_2292885361067759719",
+      "titre": "Top Annonce recommandée par l'agence CHF 2'475'000.- Appartement 7 pièces 1208 Genève, Con",
+      "commune": "Genève",
+      "pieces": 7.0,
+      "surface": 158,
+      "prix": 2475000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/appartement/geneve/geneve/naef-immobilier-geneve-341/grand-appartement-familial-coeur-champel-1623203",
+      "nouveauProgramme": false
+    },
+    {
+      "id": "immobilier.ch_2717566403122148086",
+      "titre": "Top Annonce recommandée par l'agence CHF 2'200'000.- Maison jumelée 5 pièces 1228 Plan-les",
+      "commune": "Plan-Les-Ouates",
+      "pieces": 5.0,
+      "surface": 122,
+      "prix": 2200000,
+      "source": "Immobilier.ch",
+      "url": "https://www.immobilier.ch/fr/acheter/maison/geneve/plan-les-ouates/naef-immobilier-geneve-341/belle-maison-mitoyenne-calme-plan-les-ouates-1606655",
+      "nouveauProgramme": false
+    },
     {
       "id": "immobilier.ch_5730086315723970600",
       "titre": "Appartements ou maisons à acheter dans la ville de Vessy",
